@@ -4,7 +4,7 @@
 
 I'm an **ICT Application Development student** passionate about building practical, user-friendly digital experiences and turning ideas into working applications.
 
-🎓 Diploma in ICT — Application Development
+🎓  ICT — Application Development
 💻 Java • Python • JavaScript • React • HTML • CSS
 🌐 Web Development • Application Development • APIs
 🚀 Building projects and growing my developer portfolio
